@@ -1,0 +1,72 @@
+{
+  "prostt5": {
+    "added_tokens.json": [
+      283,
+      "22ab72a011f00dd24e3574fc4e7ca30793ed048dbc1c2f42162684619c0bb201"
+    ],
+    "config.json": [
+      758,
+      "69c1915585d20b1d3c1d44a566968a27c7d9cf784f223569ffc5dc2a9e0f892c"
+    ],
+    "pytorch_model.bin": [
+      11275478387,
+      "85a7f30cbfdd6c685e31058ec0be04992df81726d8b626e5b51ef27bac32bd33"
+    ],
+    "special_tokens_map.json": [
+      2201,
+      "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f"
+    ],
+    "spiece.model": [
+      237990,
+      "74da7b4afcde53faa570114b530c726135bdfcdb813dec3abfb27f9d44db7324"
+    ],
+    "tokenizer_config.json": [
+      2605,
+      "2f9e8c3dee1e7b921165c972566f35203a5bfcefca370d588c739ed71a52b067"
+    ]
+  },
+  "dplm2": {
+    "config.json": [
+      818,
+      "89f9495a8a6beffcc596d72a2575185bc81ffdc947930fdac26bc5f3a8ff0fb2"
+    ],
+    "pytorch_model-00001-of-00004.bin": [
+      2979629459,
+      "d8c641eae6bf891581ec64d543169891b093e296f5679ac75c695bcf596b4211"
+    ],
+    "pytorch_model-00002-of-00004.bin": [
+      2989778572,
+      "6478ad86ec5fef3d1d26580493af2d8666009d3ff884f3f88548080c8bbf94b5"
+    ],
+    "pytorch_model-00003-of-00004.bin": [
+      2989747385,
+      "dde8f88dac4a6355488c2fb433ee12cd69f1169950566624fba43684d4d99dc6"
+    ],
+    "pytorch_model-00004-of-00004.bin": [
+      2575816976,
+      "17ec0145152bc10e4dd3b4c2edff337979f6b99ee7c7bfd6cf4e6dbd7262d079"
+    ],
+    "pytorch_model.bin.index.json": [
+      55422,
+      "ed46e549f09e745fa7bc1a2fd5a53e3d3e6436656303bbbd84e9b8a431626118"
+    ],
+    "special_tokens_map.json": [
+      303,
+      "10d6448302e43bd18bc2b648a750ade73a1464d77340f44fc6360151f89bd593"
+    ],
+    "tokenizer_config.json": [
+      2021,
+      "7a5d37814dcb75ed58ee5c9f454cf5f1a60d6b67a868d81b4dad9aa94087b3ce"
+    ],
+    "vocab.txt": [
+      41119,
+      "d6bd0a2b1a0bd0f8e10568cfd75443e62a4bcf794907e93f41a5f945baf3b900"
+    ]
+  },
+  "tokenizer": {
+    "vocab.txt": [
+      41119,
+      "d6bd0a2b1a0bd0f8e10568cfd75443e62a4bcf794907e93f41a5f945baf3b900"
+    ]
+  }
+}

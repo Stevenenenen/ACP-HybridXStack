@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+datasets/**/*.fasta -text
+datasets/SHA256SUMS text eol=lf
+checkpoints/** -text

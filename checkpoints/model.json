@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "meta/indices.npy": "b1ded385b205e6f47a914081447e2b57db9081f38c562a93b6f73fdc108a7fa4",
+    "doc/doc.pt": "bf666a8a1bd3c77e07503293cb9a6abf9547c5036571e3ea742d0674544d9021",
+    "rabit/rabit.npz": "cb0e1c1290a1e10ab9d56e961512b5877dea3e773536bea55ad4df51293df1f9",
+    "xgboost/xgb.ubj": "fc8b53e8de1f9d94cd4889f77c509665a51ec88de2c1e08a6237da89c170c2a6",
+    "meta/stack.json": "b522b8cd4f097242e5e92b682cdb97f4b8e1a81b50ad588d310f017ae1d30aa1",
+    "meta/background.npy": "8e03d274e4b40a1c9983d7d3ff95caab35187220a909882c05ffe3fd7b412403"
+  },
+  "threshold": 0.5493686377849392,
+  "encoders": {
+    "prostt5": {
+      "repo": "Rostlab/ProstT5",
+      "revision": "d7d097d5bf9a993ab8f68488b4681d6ca70db9e5"
+    },
+    "dplm2": {
+      "repo": "airkingbd/dplm2_3b",
+      "revision": "9e77567926f98d1b997ea9131a8eeb035b9bf827"
+    },
+    "tokenizer": {
+      "repo": "airkingbd/dplm2_650m",
+      "revision": "0bc69b644976c6680ab7e26669854d1979e8876e"
+    }
+  }
+}

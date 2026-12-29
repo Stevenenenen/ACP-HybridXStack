@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACP-HybridXStack · Local predictor</title>
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="css/studio.css">
+<script src="js/icons.js" defer></script><script src="js/peptide.js" defer></script>
+<script src="js/examples.js" defer></script><script src="js/app.js" defer></script>
+<style>.provenance,.note,.record span{overflow-wrap:anywhere}.record span:first-child{min-width:0}#answer[aria-busy="true"] .empty{cursor:progress}#sequence:disabled{opacity:.8}</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#predictor" class="brand"><img src="assets/mark.svg" alt="" width="42" height="42">ACP-HybridXStack</a>
+<nav><a href="#predictor"><i data-i="ScanLine"></i>Predictor</a><a href="#history"><i data-i="History"></i>History</a><a href="#about"><i data-i="BookOpen"></i>About</a></nav>
+<div class="utility"><span class="status">Local predictor</span><span class="sep"></span><button class="icon" id="help" aria-label="Help" title="Help"><i data-i="CircleHelp"></i></button></div>
+</div></header>
+<main class="wrap">
+<div id="predictor">
+<section class="hero">
+<canvas id="molecule" width="1600" height="400" aria-hidden="true"></canvas>
+<div><h1>Anticancer peptide predictor</h1>
+<p>Classify peptide sequences and explore the features behind each prediction.</p></div>
+</section>
+<div class="pair">
+<section class="card entry">
+<div class="heading"><h2><span class="glyph"><i data-i="Dna"></i></span>Sequence input</h2>
+<div class="holder"><button class="mini examples" id="examples" aria-expanded="false"><i data-i="FlaskConical"></i>Examples<i data-i="ChevronDown"></i></button>
+<div id="menu" hidden></div></div></div>
+<div class="switch modes"><button id="single" aria-pressed="true"><i data-i="Text"></i>Single sequence</button><button id="batch" aria-pressed="false"><i data-i="Files"></i>Batch FASTA</button></div>
+<div class="line"><label for="sequence" id="label">Amino acid sequence</label>
+<div class="actions"><button id="upload" hidden><i data-i="Upload"></i>Upload</button><button id="clear"><i data-i="Eraser"></i>Clear</button></div></div>
+<input type="file" id="file" hidden accept=".fa,.faa,.fasta,.txt">
+<div class="editor">
+<textarea id="sequence" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="Paste a peptide sequence"></textarea>
+<div class="meter"><span id="validation" role="status"></span><span id="length"></span></div>
+</div>
+<button id="submit" class="primary"><i data-i="Play"></i><span>Run prediction</span></button>
+</section>
+<section class="card output">
+<div class="heading"><h2><span class="glyph lilac"><i data-i="Activity"></i></span><span id="resultTitle">Prediction result</span></h2>
+<button class="mini" id="export"><i data-i="Download"></i>Export CSV</button></div>
+<div id="answer" aria-live="polite"></div>
+</section>
+</div>
+<section class="card explain" id="explain">
+<div class="heading"><h2><span class="glyph lilac"><i data-i="ChartNoAxesColumn"></i></span>Feature contributions<button class="icon" id="info" aria-label="How to read contributions"><i data-i="Info"></i></button></h2>
+<div class="switch views"><button id="chart" aria-pressed="true"><i data-i="ChartBar"></i>Chart</button><button id="table" aria-pressed="false"><i data-i="Table2"></i>Table</button></div>
+</div>
+<div id="plot"></div></section>
+</div>
+<div id="history" hidden class="page"></div>
+<div id="about" hidden class="page"></div>
+<footer><span><i data-i="ShieldCheck"></i>Local inference · Sequences stay on this computer.</span><button id="guide">How to use<i data-i="ArrowUpRight"></i></button></footer>
+</main>
+<dialog id="modal"><div class="heading"><h2 id="modalTitle"></h2><button id="dismiss" class="icon" aria-label="Close"><i data-i="X"></i></button></div><div id="content"></div></dialog>
+</body></html>
